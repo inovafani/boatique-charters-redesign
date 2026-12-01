@@ -1,0 +1,8 @@
+:root{
+  --border-hairline:1px solid var(--hairline);
+  --border-hairline-dark:1px solid var(--hairline-on-dark);
+  --shadow-float:rgba(1,1,32,0.1) 0px 4px 10px 0px;
+  --ease-standard:cubic-bezier(.2,0,0,1); /* @kind other */
+  --duration-fast:120ms; /* @kind other */
+  --duration-base:200ms; /* @kind other */
+}

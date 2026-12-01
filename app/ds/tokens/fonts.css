@@ -1,0 +1,5 @@
+/* Substitutes for proprietary faces: Geist (display sans) + Geist Mono (mono caps). SIL OFL. Replace with licensed files when available. */
+@font-face{font-family:"Geist";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/Geist-400.woff2") format("woff2");}
+@font-face{font-family:"Geist";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/Geist-500.woff2") format("woff2");}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:400;font-display:swap;src:url("../fonts/GeistMono-400.woff2") format("woff2");}
+@font-face{font-family:"Geist Mono";font-style:normal;font-weight:500;font-display:swap;src:url("../fonts/GeistMono-500.woff2") format("woff2");}

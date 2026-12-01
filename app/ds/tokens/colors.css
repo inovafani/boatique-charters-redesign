@@ -1,0 +1,39 @@
+:root{
+  /* Brand */
+  --primary:#000000;
+  --on-primary:#ffffff;
+  --accent-orange:#fc4c02;
+  --accent-magenta:#ef2cc1;
+  --accent-periwinkle:#bdbbff;
+  --accent-mint:#c8f6f9;
+  --accent-peach:#fedccc; /* soft tint of accent-orange for stat tiles only */
+  /* Surface */
+  --canvas:#ffffff;
+  --hairline:#ebebeb;
+  --canvas-soft:#ebebeb;
+  --canvas-dark:#010120;
+  --hairline-on-dark:#26263a;
+  --surface-dark-soft:#313641;
+  /* Text */
+  --ink:#000000;
+  --body:#999999;
+  --on-dark:#ffffff;
+  --on-dark-muted:#a3a3b5;
+  /* Gradient — fixed object, never reorder/crop */
+  --brand-gradient:linear-gradient(90deg,#fc4c02 0%,#ef2cc1 50%,#bdbbff 100%); /* @kind color */
+  /* Semantic aliases */
+  --text-heading:var(--ink);
+  --text-body:var(--ink);
+  --text-secondary:var(--body);
+  --text-eyebrow:var(--body);
+  --surface-page:var(--canvas);
+  --surface-band-dark:var(--canvas-dark);
+  --surface-card:var(--canvas);
+  --surface-card-dark:var(--canvas-dark);
+  --surface-table-header:var(--hairline);
+  --border-default:var(--hairline);
+  --border-on-dark:var(--hairline-on-dark);
+  --cta-bg:var(--primary);
+  --cta-fg:var(--on-primary);
+  --focus-ring:var(--accent-periwinkle);
+}

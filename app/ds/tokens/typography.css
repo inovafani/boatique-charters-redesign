@@ -1,0 +1,32 @@
+:root{
+  --font-display:"Geist","The Future",ui-sans-serif,system-ui,sans-serif;
+  --font-mono:"Geist Mono","PP Neue Montreal Mono",ui-monospace,monospace;
+
+  --display-xxl-size:64px;--display-xxl-lh:70.4px;--display-xxl-ls:-1.92px;
+  --display-xl-size:40px;--display-xl-lh:48px;--display-xl-ls:-0.8px;
+  --display-lg-size:28px;--display-lg-lh:32.2px;--display-lg-ls:-0.42px;
+  --display-md-size:22px;--display-md-lh:25.3px;--display-md-ls:-0.22px;
+  --body-lg-size:18px;--body-lg-lh:23.4px;--body-lg-ls:-0.18px;
+  --body-md-size:16px;--body-md-lh:20.8px;--body-md-ls:-0.16px;
+  --caption-size:14px;--caption-lh:19.6px;--caption-ls:0px; /* @kind font */
+  --mono-button-size:16px;--mono-button-lh:16px;--mono-button-ls:0.08px;
+  --mono-eyebrow-size:11px;--mono-eyebrow-lh:11px;--mono-eyebrow-ls:0.55px;
+  --mono-label-size:11px;--mono-label-lh:15.4px;--mono-label-ls:0.055px;
+  --mono-caption-size:10px;--mono-caption-lh:14px;--mono-caption-ls:0.05px;
+
+  --weight-regular:400;
+  --weight-medium:500;
+
+  /* Composite shorthands */
+  --type-display-xxl:500 64px/70.4px var(--font-display);
+  --type-display-xl:500 40px/48px var(--font-display);
+  --type-display-lg:500 28px/32.2px var(--font-display);
+  --type-display-md:500 22px/25.3px var(--font-display);
+  --type-body-lg:400 18px/23.4px var(--font-display);
+  --type-body-md:400 16px/20.8px var(--font-display);
+  --type-caption:400 14px/19.6px var(--font-display);
+  --type-mono-button:500 16px/16px var(--font-mono);
+  --type-mono-eyebrow:500 11px/11px var(--font-mono);
+  --type-mono-label:500 11px/15.4px var(--font-mono);
+  --type-mono-caption:400 10px/14px var(--font-mono);
+}

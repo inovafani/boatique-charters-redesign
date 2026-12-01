@@ -1,0 +1,6 @@
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0}
+body{font:var(--type-body-md);letter-spacing:var(--body-md-ls);color:var(--ink);background:var(--canvas);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{color:var(--body)}
+:focus-visible{outline:2px solid var(--focus-ring);outline-offset:2px}
