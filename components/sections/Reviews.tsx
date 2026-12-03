@@ -39,7 +39,6 @@ export function Reviews() {
       onFocusCapture={() => setPaused(true)} onBlurCapture={() => setPaused(false)}>
       <div className="container container--design rv">
         <Reveal className="rv__body">
-          <div className="eyebrow">Guest reviews</div>
           <figure className="rv__fig">
             <blockquote key={i} ref={quote} className="rv__quote" aria-live="polite">“{r.quote}”</blockquote>
             <figcaption className="row gap-12" style={{ alignItems: "center" }}>
