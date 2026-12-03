@@ -137,9 +137,13 @@ button { font: inherit; color: inherit; }
 .mega { position: absolute; top: 100%; left: 0; right: 0; background: var(--canvas); color: var(--ink); border-bottom: 1px solid var(--hairline); }
 .mega__inner { padding-top: 32px; padding-bottom: 40px; display: grid; grid-template-columns: minmax(0, 560px) 340px; justify-content: center; gap: 96px; } /* links + feature sit together under the centred nav; fixed link width so the image doesn't jump between menus */
 .mega__cols { display: flex; gap: 56px; flex-wrap: wrap; }
-.mega__col { display: flex; flex-direction: column; gap: 14px; min-width: 200px; }
-.mega__title { padding-bottom: 12px; border-bottom: 1px solid var(--hairline); }
-.mega__link { font: 400 18px/1.2 var(--font-display); letter-spacing: -0.3px; }
+.mega__col { display: flex; flex-direction: column; gap: 2px; min-width: 200px; }
+.mega__title { padding-bottom: 12px; margin-bottom: 6px; border-bottom: 1px solid var(--hairline); }
+/* padding gives the highlight room; the negative margin keeps the text aligned with the column title */
+.mega__link { position: relative; isolation: isolate; display: flex; align-items: center; gap: 10px; margin: 0 -12px; padding: 8px 12px; border-radius: var(--radius-sm); font: 400 18px/1.2 var(--font-display); letter-spacing: -0.3px; }
+.mega__hl { position: absolute; inset: 0; z-index: -1; border-radius: inherit; background: color-mix(in srgb, var(--canvas-soft) 65%, var(--canvas)); }
+.mega__link[aria-current="page"] { background: var(--canvas-soft); }
+.mega__link[aria-current="page"]::after { content: ""; width: 6px; height: 6px; margin-left: auto; border-radius: 50%; background: var(--accent-orange); }
 .mega__feature { display: flex; flex-direction: column; gap: 12px; }
 .mega__img { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: var(--radius-sm); background: var(--hairline); }
 .mega__img img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }

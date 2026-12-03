@@ -1,5 +1,6 @@
 "use client";
 import { AnimatePresence, motion } from "motion/react";
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { IMG, MENUS, NAV } from "@/lib/content";
 import { Button } from "./ds";
@@ -9,6 +10,8 @@ export function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menu, setMenu] = useState<string | null>(null);
   const [mobile, setMobile] = useState(false);
+  const [hover, setHover] = useState<string | null>(null);
+  const path = usePathname();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -103,6 +106,7 @@ export function Header() {
                 <motion.div
                   key={menu}
                   className="mega__cols"
+                  onMouseLeave={() => setHover(null)}
                   initial={{ opacity: 0, y: 10 }}
                   animate={{ opacity: 1, y: 0 }}
                   exit={{ opacity: 0, y: -6 }}
@@ -115,12 +119,18 @@ export function Header() {
                         <motion.a
                           key={l.href}
                           href={l.href}
-                          className="mega__link dim"
+                          className="mega__link"
+                          aria-current={l.href === path ? "page" : undefined}
                           initial={{ opacity: 0, y: 8 }}
                           animate={{ opacity: 1, y: 0 }}
                           transition={{ duration: 0.4, ease: EASE, delay: 0.04 * i }}
+                          onMouseEnter={() => setHover(l.href)}
+                          onFocus={() => setHover(l.href)}
+                          onBlur={() => setHover(null)}
                           onClick={() => setMenu(null)}
                         >
+                          {/* one shared highlight that glides to whichever link is hovered */}
+                          {hover === l.href && <motion.span layoutId="mega-hl" className="mega__hl" transition={{ duration: 0.3, ease: EASE }} />}
                           {l.label}
                         </motion.a>
                       ))}
