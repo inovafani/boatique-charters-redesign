@@ -24,35 +24,22 @@ export function Hero() {
             <span className="hero__line">Luxury yacht charters</span>{" "}
             <span className="hero__line">&amp; liveaboards in Indonesia.</span>
           </SplitHeading>
-          <motion.div
-            className="row gap-12 wrap"
-            style={{ marginTop: 12 }}
+          <motion.p
+            className="hero__lede"
             initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, ease: EASE, delay: 0.9 }}
           >
-            <Button variant="white" size="touch" href="#enquire">Plan your charter →</Button>
-            <Button variant="ghostDark" size="touch" href="#fleet">Explore the fleet</Button>
-          </motion.div>
-        </div>
-        <div className="hero__foot">
+            Curated private charters across Raja Ampat, Komodo and the Banda Sea.<br />Planned and run by people who operate yachts in these waters every season.
+          </motion.p>
           <motion.div
-            className="hero__rule"
-            initial={{ scaleX: 0 }}
-            animate={{ scaleX: 1 }}
-            transition={{ duration: 1.6, ease: EASE, delay: 0.7 }}
-          />
-          <motion.div
-            className="hero__foot-grid"
-            initial={{ opacity: 0, y: 16 }}
+            className="row gap-12 wrap hero__ctas"
+            initial={{ opacity: 0, y: 24 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 1.2, ease: EASE, delay: 1.05 }}
           >
-            <div className="row gap-20" style={{ alignItems: "flex-end" }}>
-              <div className="hero__year">/2014</div>
-              <div className="label" style={{ maxWidth: 220 }}>Trusted by travel advisors &amp; concierges worldwide</div>
-            </div>
-            <p className="hero__lede">Curated private charters across Raja Ampat, Komodo and the Banda Sea. Planned and run by people who operate yachts in these waters every season.</p>
+            <Button variant="white" size="touch" href="#enquire">Plan your charter →</Button>
+            <Button variant="ghostDark" size="touch" href="#fleet">Explore the fleet</Button>
           </motion.div>
         </div>
       </div>
